@@ -1,10 +1,10 @@
 {
   "applicationId": "cn.mijian.reader",
-  "versionCode": 27,
-  "versionName": "0.9.14",
-  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.14/P009-Mijian-0.9.14.apk",
-  "sha256": "b5bb4e7942f75e0b9c11c7a401f9e978e45219adc58c01b88be938eed312e438",
+  "versionCode": 28,
+  "versionName": "0.9.15",
+  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.15/P009-Mijian-0.9.15.apk",
+  "sha256": "09020995485e20688be573a0b42bd261127bc44e4475a15882f352848a8257cc",
   "bytes": 43618214,
   "minSdk": 26,
-  "releaseNotes": "新增版本自检：逐段比对原著，直接告诉你这一版到底改没改；阅读页顶栏显示当前版本；云声音复用 AI 改写的同一个密钥；修复音色面板按钮顶部被裁切；改写不再因单段复核不过而退回原文"
+  "releaseNotes": "改写改成按段落分批同时进行，前两批改完就能开始读；模型只交正文，合段、删闲笔按正常改写处理，不再为通过检查而退回原文；本地音色包安装会显示解压进度，被系统打断后可直接继续、不必重新下载 147MB"
 }
