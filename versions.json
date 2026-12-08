@@ -1,0 +1,10 @@
+{
+  "applicationId": "cn.mijian.reader",
+  "versionCode": 24,
+  "versionName": "0.9.11",
+  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.11/mijian-0.9.11-release.apk",
+  "sha256": "51172d4c8b9191a6c42a33512beebb4097c6661fb6d315722722af84ce60434f",
+  "bytes": 43618214,
+  "minSdk": 26,
+  "releaseNotes": "接上了更新服务，以后新版本可以直接在App里检查和安装；免费模型入口加了火山方舟（豆包），额度最宽、国内直连；设置页能看到本月改写了多少本；撞限流时会说清这个平台到底卡在哪，不再只说稍后重试"
+}
