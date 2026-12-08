@@ -1,10 +1,10 @@
 {
   "applicationId": "cn.mijian.reader",
-  "versionCode": 28,
-  "versionName": "0.9.15",
-  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.15/P009-Mijian-0.9.15.apk",
-  "sha256": "09020995485e20688be573a0b42bd261127bc44e4475a15882f352848a8257cc",
-  "bytes": 43618214,
+  "versionCode": 29,
+  "versionName": "0.9.16",
+  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.16/P009-Mijian-0.9.16.apk",
+  "sha256": "bb94a6677e442bf77df21fb5cc721cf2ac2aa4666f370cde0452bf64bfc4d6eb",
+  "bytes": 43634634,
   "minSdk": 26,
-  "releaseNotes": "改写改成按段落分批同时进行，前两批改完就能开始读；模型只交正文，合段、删闲笔按正常改写处理，不再为通过检查而退回原文；本地音色包安装会显示解压进度，被系统打断后可直接继续、不必重新下载 147MB"
+  "releaseNotes": "更新下载改用手机系统自带的下载器，和个人助理一样：断点由系统保留、网络稳了自己接着下、App 关掉或手机重启也不影响。勾了「只在 Wi-Fi 下载」而在用流量时，会明确写「正在等 Wi-Fi」并给出「用流量继续下载」的按钮，不再卡在灰按钮上干等。"
 }
