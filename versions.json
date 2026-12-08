@@ -1,10 +1,10 @@
 {
   "applicationId": "cn.mijian.reader",
-  "versionCode": 26,
-  "versionName": "0.9.13",
-  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.13/P009-Mijian-0.9.13.apk",
-  "sha256": "d5cdc76ea53624be92c76f8376049b200b24f1135b349bd7cca9bd506ce4d09a",
+  "versionCode": 27,
+  "versionName": "0.9.14",
+  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.14/P009-Mijian-0.9.14.apk",
+  "sha256": "b5bb4e7942f75e0b9c11c7a401f9e978e45219adc58c01b88be938eed312e438",
   "bytes": 43618214,
   "minSdk": 26,
-  "releaseNotes": "改写完成后点一下就直接进入新版，不用再选一次；版本列表按最新排序；修复切换版本后正文不变的问题；阅读页右上角三个点里，最上方直接列出可读版本"
+  "releaseNotes": "新增版本自检：逐段比对原著，直接告诉你这一版到底改没改；阅读页顶栏显示当前版本；云声音复用 AI 改写的同一个密钥；修复音色面板按钮顶部被裁切；改写不再因单段复核不过而退回原文"
 }
