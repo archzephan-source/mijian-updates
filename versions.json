@@ -1,10 +1,10 @@
 {
   "applicationId": "cn.mijian.reader",
-  "versionCode": 25,
-  "versionName": "0.9.12",
-  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.12/P009-Mijian-0.9.12.apk",
-  "sha256": "5988a840ad95a02622b0e81177df01c06185d7ca941b3ac5d6747f2a23d71c58",
+  "versionCode": 26,
+  "versionName": "0.9.13",
+  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.13/P009-Mijian-0.9.13.apk",
+  "sha256": "d5cdc76ea53624be92c76f8376049b200b24f1135b349bd7cca9bd506ce4d09a",
   "bytes": 43618214,
   "minSdk": 26,
-  "releaseNotes": "后台改写有了真实百分比和倒计时，面板可收起，任务照常继续；某一段过不了审核会保留原文继续，不再整本作废，网络抖动会自动重试；修复了文字高亮位置偏移和两处同时高亮；重做听书工具栏与音色面板，换音色立即生效；加减30秒会自动跳到当前朗读位置"
+  "releaseNotes": "改写完成后点一下就直接进入新版，不用再选一次；版本列表按最新排序；修复切换版本后正文不变的问题；阅读页右上角三个点里，最上方直接列出可读版本"
 }
