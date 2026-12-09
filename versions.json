@@ -1,10 +1,10 @@
 {
   "applicationId": "cn.mijian.reader",
-  "versionCode": 29,
-  "versionName": "0.9.16",
-  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.16/P009-Mijian-0.9.16.apk",
-  "sha256": "bb94a6677e442bf77df21fb5cc721cf2ac2aa4666f370cde0452bf64bfc4d6eb",
-  "bytes": 43634634,
+  "versionCode": 30,
+  "versionName": "0.9.17",
+  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.17/P009-Mijian-0.9.17.apk",
+  "sha256": "fb9976e0913181f93fe959c41e08f5b8d4c3282c3e9a876ba0738683dc6673c2",
+  "bytes": 43634630,
   "minSdk": 26,
-  "releaseNotes": "更新下载改用手机系统自带的下载器，和个人助理一样：断点由系统保留、网络稳了自己接着下、App 关掉或手机重启也不影响。勾了「只在 Wi-Fi 下载」而在用流量时，会明确写「正在等 Wi-Fi」并给出「用流量继续下载」的按钮，不再卡在灰按钮上干等。"
+  "releaseNotes": "改写换了做法：动笔前先通读全文，列出「解谜必需事实清单」，再按清单和字数上限压缩。故事精选版压到原著四成左右，紧凑故事版压到一成五左右，不再出现「说是梗概版，结果还有一万多字」。压完还会对账，没保住的关键事实会写在版本卡片上；压得不够也会标出来，一眼能看出这一版达没达到目标。"
 }
