@@ -1,10 +1,11 @@
 {
   "applicationId": "cn.mijian.reader",
-  "versionCode": 31,
-  "versionName": "0.9.18",
-  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.18/P009-Mijian-0.9.18.apk",
-  "sha256": "70aa9aa2a21dc6bdf72a8eb59f9797156a67471024464505969e1d84cba3a270",
+  "versionCode": 32,
+  "versionName": "0.9.19",
+  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.19/P009-Mijian-0.9.19.apk",
+  "sha256": "a0dbc0ec3326bf1592836361dd17fed2cbe18fa9023131bd580b1f8bbb1bce9e",
   "bytes": 43634630,
   "minSdk": 26,
-  "releaseNotes": "紧凑故事版压到目标：两万字的小说从一万一千字（51%）压到三千字（15%），精选版 38%。压缩改写改为开推理、块切小、长度对不齐按比例映射、失败先拆半重写、解答段自动放宽、结尾必须写完。对账不再把原著里明明有的事实报成新增。另修掉「重新生成同一版」变成空操作的问题。"
+  "file": "P009-Mijian-0.9.19.apk",
+  "releaseNotes": "紧凑故事版重做：先通读全书列出解谜必需事实与推理步骤，再按清单和字数上限改写。新增三道自检——补上「谁提供指纹谁就是凶手」这类关键推理；线索必须带上它为什么反常的参照；答案按人物对话推进，不再一句一段或反复复述。实测同一本两万字短篇压到 15%，字数、线索、结局均达标。"
 }
