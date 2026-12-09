@@ -1,11 +1,11 @@
 {
   "applicationId": "cn.mijian.reader",
-  "versionCode": 32,
-  "versionName": "0.9.19",
-  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.19/P009-Mijian-0.9.19.apk",
-  "sha256": "a0dbc0ec3326bf1592836361dd17fed2cbe18fa9023131bd580b1f8bbb1bce9e",
-  "bytes": 43634630,
+  "versionCode": 36,
+  "versionName": "0.9.23",
+  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.23/P009-Mijian-0.9.23.apk",
+  "sha256": "26a41ab0ff44b7fd4c449cad301c25af6dbe1b762a8aaab378e750cc760ddcf8",
+  "bytes": 43634634,
   "minSdk": 26,
-  "file": "P009-Mijian-0.9.19.apk",
-  "releaseNotes": "紧凑故事版重做：先通读全书列出解谜必需事实与推理步骤，再按清单和字数上限改写。新增三道自检——补上「谁提供指纹谁就是凶手」这类关键推理；线索必须带上它为什么反常的参照；答案按人物对话推进，不再一句一段或反复复述。实测同一本两万字短篇压到 15%，字数、线索、结局均达标。"
+  "file": "P009-Mijian-0.9.23.apk",
+  "releaseNotes": "界面 · 阅读页第一行不再被顶栏压掉半行。 · 「听」从右下角圆球移到工具栏，不再压住正文。 · 书架按正文书名显示：导入的拼音文件名不会再当书名，长按书卡可以自己改名。 改写 · 身份特征（疤、耳孔这类）要求在人物第一次出场时由见过他的人说出，不再等到揭晓才补。 · 时间、金额、数字照原著，不许近似。 · 结尾复盘改成人物对话，不再一句一段或通篇通报。 · 批次拼接处重复的句子会自动去掉。 验证 第二篇用柯南·道尔《红发会》（1892，已公版）跑通全流程：11,429 字压到 1,611 字（14%），七步推理链完整，关键细节十项齐全。独立复核结论为「有缺陷但可发布」，剩余三处细节（“一小时”漏了“一刻钟”、一处人物同行写错、抓捕少了两句）记在下一轮。"
 }
