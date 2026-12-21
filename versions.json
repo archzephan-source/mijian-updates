@@ -1,11 +1,11 @@
 {
   "applicationId": "cn.mijian.reader",
-  "versionCode": 46,
-  "versionName": "0.9.33",
-  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.33/P009-Mijian-0.9.33.apk",
-  "sha256": "9d71e89485fd0f442f682edea7e00789af049d352981fefab9881f3169c5c706",
-  "bytes": 43818043,
+  "versionCode": 47,
+  "versionName": "0.9.34",
+  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.34/P009-Mijian-0.9.34.apk",
+  "sha256": "6aad31892f78310647ea69a4241395d26e141db717db06c49fb24f85dde594ff",
+  "bytes": 43820183,
   "minSdk": 26,
-  "file": "P009-Mijian-0.9.33.apk",
-  "releaseNotes": "改写与纠错更稳：不再把“我知道”误认成说话人，分工改写不再被误判缺漏，楼层、次数等数量会保留；分段与解答分界按实际落盘核对。听书切回已生成章节更快，改写会检查证词遗漏后再交稿；可切换易记名、长按正文看插图，谜题与解答分开阅读。仍有个别细节漏写（如伙计乐得放假、威尔逊抱怨每周损失四英镑、上下防线对照、赌注量级），部分段落跳回原文时定位有偏差；首次合成仍需等待，真机外放、蓝牙和在线模型尚未验证。"
+  "file": "P009-Mijian-0.9.34.apk",
+  "releaseNotes": "换了新图标：纯黑底、米白线条，一本由直线和圆弧组成的打开的书，书里嵌着 12×8 的「重楼长线」迷宫——顶边第 6 列进、底边第 6 列出，书脊中轴有三段竖墙，入口到出口只有一条 77 步的正解；四周留白不贴边，方形、圆角、圆形桌面都完整显示。通知栏改用独立透明底小图标。本版只改图标和版本号，不改其他功能；与上一版同签名，可直接覆盖升级，书架、进度、笔记、书签保留。"
 }
