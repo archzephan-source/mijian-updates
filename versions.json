@@ -1,11 +1,11 @@
 {
   "applicationId": "cn.mijian.reader",
-  "versionCode": 47,
-  "versionName": "0.9.34",
-  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.34/P009-Mijian-0.9.34.apk",
-  "sha256": "6aad31892f78310647ea69a4241395d26e141db717db06c49fb24f85dde594ff",
-  "bytes": 43820183,
+  "versionCode": 48,
+  "versionName": "0.9.35",
+  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.35/P009-Mijian-0.9.35.apk",
+  "sha256": "9fea617da4b11655c11a56b2eb2624b8bb91e7423160b6632193b114608adad7",
+  "bytes": 43837075,
   "minSdk": 26,
-  "file": "P009-Mijian-0.9.34.apk",
-  "releaseNotes": "换了新图标：纯黑底、米白线条，一本由直线和圆弧组成的打开的书，书里嵌着 12×8 的「重楼长线」迷宫——顶边第 6 列进、底边第 6 列出，书脊中轴有三段竖墙，入口到出口只有一条 77 步的正解；四周留白不贴边，方形、圆角、圆形桌面都完整显示。通知栏改用独立透明底小图标。本版只改图标和版本号，不改其他功能；与上一版同签名，可直接覆盖升级，书架、进度、笔记、书签保留。"
+  "file": "P009-Mijian-0.9.35.apk",
+  "releaseNotes": "AI 主持人更像按规范带团的 DM：问书里的事实只按你已经读到的内容回答；想要提示会先征求你同意，一次只深一点，明确说先停就停；结案后可以分项查看每条依据，揭开谜底前会再确认。设置 → AI 里新增「DM 回复模型」，可以切换不同 AI 模型来体验和对比（内容审核仍用原来的服务设置）。桌面图标换成墨绿色、米白线条的打开的书。已知不足：少数比较绕口的说法（例如换着法子说「先别提示」或「再具体点」）还可能判断不准，下一版继续改进。与上一版同签名，可直接覆盖升级，书架、进度、笔记、书签都会保留。"
 }
