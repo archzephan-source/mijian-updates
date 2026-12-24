@@ -1,11 +1,11 @@
 {
   "applicationId": "cn.mijian.reader",
-  "versionCode": 48,
-  "versionName": "0.9.35",
-  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.35/P009-Mijian-0.9.35.apk",
-  "sha256": "9fea617da4b11655c11a56b2eb2624b8bb91e7423160b6632193b114608adad7",
+  "versionCode": 49,
+  "versionName": "0.9.36",
+  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.36/P009-Mijian-0.9.36.apk",
+  "sha256": "0c4afe8c87bed66cb91f0bb54d555bad532782ceaaa900518b4b5b28ebb23974",
   "bytes": 43837075,
   "minSdk": 26,
-  "file": "P009-Mijian-0.9.35.apk",
-  "releaseNotes": "AI 主持人更像按规范带团的 DM：问书里的事实只按你已经读到的内容回答；想要提示会先征求你同意，一次只深一点，明确说先停就停；结案后可以分项查看每条依据，揭开谜底前会再确认。设置 → AI 里新增「DM 回复模型」，可以切换不同 AI 模型来体验和对比（内容审核仍用原来的服务设置）。桌面图标换成墨绿色、米白线条的打开的书。已知不足：少数比较绕口的说法（例如换着法子说「先别提示」或「再具体点」）还可能判断不准，下一版继续改进。与上一版同签名，可直接覆盖升级，书架、进度、笔记、书签都会保留。"
+  "file": "P009-Mijian-0.9.36.apk",
+  "releaseNotes": "云端听书明显更快更顺：点播放后约 1.9 秒开口（实测模拟器 1,910 毫秒），断点重播只要 67 毫秒；连续播放多段时自动提前准备后面的内容，实测段与段之间暂停 10 毫秒、没有卡顿。云端音色现在直接用文字 AI 的 OpenRouter 密钥，不用再单独准备 DeepSeek 官方密钥；女声 Sarah、男声 Brian，声音自然。本地离线音色和手机朗读保持原样。目前的测试在安卓模拟器上完成，实体手机外放、蓝牙耳机和超长整本连续听书还没有实测；若听书时遇到不顺畅，请告诉我们具体场景。与上一版同签名，可直接覆盖升级，书架、进度、笔记、书签都会保留。"
 }
