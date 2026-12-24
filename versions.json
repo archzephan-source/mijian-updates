@@ -1,11 +1,11 @@
 {
   "applicationId": "cn.mijian.reader",
-  "versionCode": 49,
-  "versionName": "0.9.36",
-  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.36/P009-Mijian-0.9.36.apk",
-  "sha256": "0c4afe8c87bed66cb91f0bb54d555bad532782ceaaa900518b4b5b28ebb23974",
+  "versionCode": 50,
+  "versionName": "0.9.37",
+  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.37/P009-Mijian-0.9.37.apk",
+  "sha256": "f7099643198da5b1bd0f922a9a7585e02250b7010a4badcdc84c0469b50654d3",
   "bytes": 43837075,
   "minSdk": 26,
-  "file": "P009-Mijian-0.9.36.apk",
-  "releaseNotes": "云端听书明显更快更顺：点播放后约 1.9 秒开口（实测模拟器 1,910 毫秒），断点重播只要 67 毫秒；连续播放多段时自动提前准备后面的内容，实测段与段之间暂停 10 毫秒、没有卡顿。云端音色现在直接用文字 AI 的 OpenRouter 密钥，不用再单独准备 DeepSeek 官方密钥；女声 Sarah、男声 Brian，声音自然。本地离线音色和手机朗读保持原样。目前的测试在安卓模拟器上完成，实体手机外放、蓝牙耳机和超长整本连续听书还没有实测；若听书时遇到不顺畅，请告诉我们具体场景。与上一版同签名，可直接覆盖升级，书架、进度、笔记、书签都会保留。"
+  "file": "P009-Mijian-0.9.37.apk",
+  "releaseNotes": "案件还原的入口和对话更稳了：进入前会先检查 AI 服务是否配好、当前这本书能不能分清楚谜题和解答；没配好会直接带你去设置，分不清会提示先切回原著，不再进了对话才被一句「暂不判断」挡回来。对话中遇到断网、超时或回答没通过核对，问题会保留在原处并给出重试按钮，重试通常能接着完成这一轮。这次修复在安卓模拟器上用模拟回复验证通过；截图里那份《P的妄想》改写版和真实在线服务尚未复测，如仍遇到进不去或答不上，请把书名和当时操作告诉我们。与上一版同签名，可直接覆盖升级，书架、进度、笔记、书签和对话记录都会保留。"
 }
