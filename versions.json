@@ -1,11 +1,11 @@
 {
   "applicationId": "cn.mijian.reader",
-  "versionCode": 57,
-  "versionName": "0.9.44",
-  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.44/P009-Mijian-0.9.44.apk",
-  "sha256": "9a288e6613d033c89ad91a70ecb5ce773f5ef9b2ccaee28eb1c828a556755786",
-  "bytes": 46145960,
+  "versionCode": 58,
+  "versionName": "0.9.45",
+  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.45/P009-Mijian-0.9.45.apk",
+  "sha256": "ab0c226e3df315c8707cc05e7b5caa59c55b04e4899c1b9822cae84841654d2a",
+  "bytes": 46752022,
   "minSdk": 26,
-  "file": "P009-Mijian-0.9.44.apk",
-  "releaseNotes": "新增《一桶阿蒙蒂亚多酒》《大楼》《夫人探索》，三篇已独立逐段复审，含两版浓缩。书城共23篇。原20部仍含试读和待复审稿，不含4部内测。AI DM 尚未完成全部实测。"
+  "file": "P009-Mijian-0.9.45.apk",
+  "releaseNotes": "更新20部公版作品的中文全文、故事精选和紧凑故事，调整谜面、解答与人物易记名。独立审校仍在进行，AI DM 尚未完成全部实测。"
 }
