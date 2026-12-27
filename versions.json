@@ -1,11 +1,11 @@
 {
   "applicationId": "cn.mijian.reader",
-  "versionCode": 55,
-  "versionName": "0.9.42",
-  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.42/P009-Mijian-0.9.42.apk",
-  "sha256": "a1d396ce54b93b74786d0b767c98778769ee111ed0d3d1bc4a9929b0215873e7",
-  "bytes": 45169758,
+  "versionCode": 57,
+  "versionName": "0.9.44",
+  "apkUrl": "https://github.com/archzephan-source/mijian-updates/releases/download/v0.9.44/P009-Mijian-0.9.44.apk",
+  "sha256": "9a288e6613d033c89ad91a70ecb5ce773f5ef9b2ccaee28eb1c828a556755786",
+  "bytes": 46145960,
   "minSdk": 26,
-  "file": "P009-Mijian-0.9.42.apk",
-  "releaseNotes": "内测版（不上架）。案件还原对话调整：\n\n· 去掉「问案情」按钮和示例弹窗，不再分两个入口。进入案件还原后，用同一个输入框就能问案情细节、说自己的推理，再接着追问，边问边还原。\n· 保留重新梳理谜面、防剧透和原文依据展示。\n· 验证：四轮「问细节 → 说推理 → 接着追问」交替测试通过，模拟器 16 项检查通过；尚未用真实在线服务和实体手机复测。\n· 与上一版同签名，可直接覆盖升级，书架、进度、笔记、书签和对话记录都会保留。"
+  "file": "P009-Mijian-0.9.44.apk",
+  "releaseNotes": "新增《一桶阿蒙蒂亚多酒》《大楼》《夫人探索》，三篇已独立逐段复审，含两版浓缩。书城共23篇。原20部仍含试读和待复审稿，不含4部内测。AI DM 尚未完成全部实测。"
 }
